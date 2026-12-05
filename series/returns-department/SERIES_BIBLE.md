@@ -27,3 +27,7 @@ A big-box store returns counter at Christmas. Red "RETURNS" sign with a box icon
 |---|-------|------|-----------|
 | 1 | Returns Department | Empty chocolate advent calendar | The CCTV shows her eating all 24; the trainee stamps REFUND anyway; the camera pushes in on the dog's grin |
 | 2 | Returns Department: Day 2 | Gingerbread house with the roof bitten off | The manager confiscates the stamp; the trainee pulls out a bigger one |
+
+## Production log
+
+- **Ep 2, v1 (2026-12-05):** Seedance 2.5 on Higgsfield, omni-reference mode, 10s, 9:16, 1080p, native audio. Two cropped Ep 1 frames used as image references (not as start frame). Paid with 160 Seedance cashback credits. File: `renders/ep02_seedance_v1.mp4`. Follow end card left out, to be added in editing.
